@@ -1,1 +1,1 @@
-Layout das telas usadas na disciplina de Ambiente de Desenvolvimento de Software serão salvas nessa pasta 
+Layout das telas usadas na disciplina de Ambiente de Desenvolvimento de Software serão salvas nessa pasta ..
